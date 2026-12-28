@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "零号線 / NULL LINE",
+  "short_name": "零号線",
+  "description": "雨の東京を駆ける一人称3Dアクション。序章と夜景ツアーを収録。",
+  "lang":"ja",
+  "start_url":"./",
+  "scope":"./",
+  "display": "fullscreen",
+  "background_color":"#03090a",
+  "theme_color":"#050d0e",
+  "icons":[
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
